@@ -1,0 +1,453 @@
+   1: <div id="home" class="min-h-screen bg-white text-neutral-900">
+   2:   <header class="bg-black text-white">
+   3:     <div class="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
+   4:       <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+   5:         <a class="inline-flex items-center gap-3" href="#home" aria-label="Wonderglam">
+   6:           <img
+   7:             class="h-12 w-auto"
+   8:             src="../../../assets/wonderglam-logo.png"
+   9:             alt="Wonderglam"
+  10:           />
+  11:         </a>
+  12:         <nav class="flex flex-wrap items-center gap-4 text-sm font-semibold uppercase tracking-wider md:gap-8">
+  13:           <a class="transition hover:text-fuchsia-400" href="#home">Home</a>
+  14:           <a class="transition hover:text-fuchsia-400" href="#nosotros">Nosotros</a>
+  15:           <a class="transition hover:text-fuchsia-400" href="#academia">Academia</a>
+  16:           <a class="transition hover:text-fuchsia-400" href="#contacto">Contacto</a>
+  17:           <a class="transition hover:text-fuchsia-400" href="#shop">Shop</a>
+  18:         </nav>
+  19:       </div>
+  20:     </div>
+  21:   </header>
+  22: 
+  23:   <main class="flex flex-col gap-20 pb-20">
+  24:     <section id="banner" class="relative overflow-hidden bg-slate-900 text-white">
+  25:       <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+  26:         <div class="relative">
+  27:           <div
+  28:             class="flex snap-x snap-mandatory gap-6 overflow-x-auto rounded-[2.5rem] bg-slate-800/40 p-4 pb-10"
+  29:             aria-label="Banners Wonderglam"
+  30:           >
+  31:             <article class="group relative min-w-full overflow-hidden rounded-[2rem]">
+  32:               <img
+  33:                 class="h-[26rem] w-full object-cover"
+  34:                 src="../../../assets/home/imagenes/banner1.png"
+  35:                 alt="Estudiante aplicando maquillaje en clase Wonderglam"
+  36:               />
+  37:               <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/30 to-transparent transition group-hover:from-black/90"></div>
+  38:               <div class="absolute inset-0 flex flex-col justify-end gap-4 p-10">
+  39:                 <span class="text-xs uppercase tracking-[0.4em] text-fuchsia-300">Diplomado</span>
+  40:                 <h1 class="text-3xl font-bold uppercase tracking-widest sm:text-4xl">
+  41:                   Elige tu camino profesional en maquillaje
+  42:                 </h1>
+  43:                 <p class="max-w-xl text-sm text-white/80">
+  44:                   Domina t&eacute;cnicas de tendencia con el acompa&ntilde;amiento de artistas certificados y acceso a producto profesional.
+  45:                 </p>
+  46:                 <div class="flex flex-wrap items-center gap-4">
+  47:                   <a
+  48:                     class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold uppercase tracking-wider text-slate-900 transition hover:bg-white/90"
+  49:                     href="#academia"
+  50:                   >
+  51:                     Quiero conocer el plan
+  52:                   </a>
+  53:                   <a
+  54:                     class="inline-flex items-center justify-center rounded-full border border-white/40 px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-white/10"
+  55:                     href="https://wa.me/528126325066"
+  56:                     target="_blank"
+  57:                     rel="noopener nofollow"
+  58:                   >
+  59:                     Agenda tu llamada
+  60:                   </a>
+  61:                 </div>
+  62:               </div>
+  63:             </article>
+  64:             <article class="group relative min-w-full overflow-hidden rounded-[2rem]">
+  65:               <img
+  66:                 class="h-[26rem] w-full object-cover"
+  67:                 src="../../../assets/home/imagenes/banner2.png"
+  68:                 alt="Modelo con maquillaje editorial Wonderglam"
+  69:               />
+  70:               <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/30 to-transparent transition group-hover:from-black/90"></div>
+  71:               <div class="absolute inset-0 flex flex-col justify-end gap-4 p-10">
+  72:                 <span class="text-xs uppercase tracking-[0.4em] text-fuchsia-300">Academia</span>
+  73:                 <h2 class="text-3xl font-bold uppercase tracking-widest sm:text-4xl">
+  74:                   Workshops y masterclass sin costo extra
+  75:                 </h2>
+  76:                 <p class="max-w-xl text-sm text-white/80">
+  77:                   Crece tu portafolio con pr&aacute;cticas reales y sesiones dirigidas por invitados especiales de la industria.
+  78:                 </p>
+  79:               </div>
+  80:             </article>
+  81:             <article class="group relative min-w-full overflow-hidden rounded-[2rem]">
+  82:               <img
+  83:                 class="h-[26rem] w-full object-cover"
+  84:                 src="../../../assets/home/imagenes/banner3.png"
+  85:                 alt="Estaciones de maquillaje con alumna Wonderglam"
+  86:               />
+  87:               <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/30 to-transparent transition group-hover:from-black/90"></div>
+  88:               <div class="absolute inset-0 flex flex-col justify-end gap-4 p-10">
+  89:                 <span class="text-xs uppercase tracking-[0.4em] text-fuchsia-300">Comunidad</span>
+  90:                 <h2 class="text-3xl font-bold uppercase tracking-widest sm:text-4xl">
+  91:                   Networking con artistas y marcas aliadas
+  92:                 </h2>
+  93:                 <p class="max-w-xl text-sm text-white/80">
+  94:                   Accede a beneficios exclusivos, colaboraciones y eventos creados para impulsar tu marca personal.
+  95:                 </p>
+  96:               </div>
+  97:             </article>
+  98:             <article class="group relative min-w-full overflow-hidden rounded-[2rem]">
+  99:               <img
+ 100:                 class="h-[26rem] w-full object-cover"
+ 101:                 src="../../../assets/home/imagenes/banner4.png"
+ 102:                 alt="Kit profesional Wonderglam sobre mesa"
+ 103:               />
+ 104:               <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/30 to-transparent transition group-hover:from-black/90"></div>
+ 105:               <div class="absolute inset-0 flex flex-col justify-end gap-4 p-10">
+ 106:                 <span class="text-xs uppercase tracking-[0.4em] text-fuchsia-300">Kit Wonderglam</span>
+ 107:                 <h2 class="text-3xl font-bold uppercase tracking-widest sm:text-4xl">
+ 108:                   Todo tu material profesional va por nuestra cuenta
+ 109:                 </h2>
+ 110:                 <p class="max-w-xl text-sm text-white/80">
+ 111:                   Incluye brochas, productos cosm&eacute;ticos y recursos digitales listos para tus pr&aacute;cticas.
+ 112:                 </p>
+ 113:               </div>
+ 114:             </article>
+ 115:           </div>
+ 116:           <div class="pointer-events-none absolute inset-y-0 right-8 hidden items-center text-xs font-semibold uppercase tracking-[0.5em] text-white/50 md:flex">
+ 117:             Desliza
+ 118:           </div>
+ 119:           <div class="mt-6 flex items-center justify-center gap-2">
+ 120:             <span class="h-[0.35rem] w-10 rounded-full bg-fuchsia-400"></span>
+ 121:             <span class="h-[0.35rem] w-3 rounded-full bg-white/40"></span>
+ 122:             <span class="h-[0.35rem] w-3 rounded-full bg-white/40"></span>
+ 123:             <span class="h-[0.35rem] w-3 rounded-full bg-white/40"></span>
+ 124:           </div>
+ 125:         </div>
+ 126:       </div>
+ 127:     </section>
+ 128: 
+ 129:     <section id="destacados" class="px-4 sm:px-6 lg:px-8">
+ 130:       <div class="mx-auto max-w-7xl">
+ 131:         <div class="grid gap-6 md:grid-cols-3">
+ 132:           <a class="group relative overflow-hidden rounded-[2.25rem]" href="#academia">
+ 133:             <img
+ 134:               class="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
+ 135:               src="../../../assets/home/imagenes/imagen-h1.png"
+ 136:               alt="Alumna en curso Wonderglam"
+ 137:             />
+ 138:             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+ 139:             <div class="absolute inset-0 flex flex-col justify-end gap-3 p-8 text-white">
+ 140:               <span class="text-xs uppercase tracking-[0.4em] text-white/70">Cursos</span>
+ 141:               <h3 class="text-2xl font-bold uppercase tracking-widest">Programas profesionales</h3>
+ 142:               <p class="text-sm text-white/80">
+ 143:                 Diplomados y certificaciones en maquillaje social, editorial y FX.
+ 144:               </p>
+ 145:             </div>
+ 146:           </a>
+ 147:           <a class="group relative overflow-hidden rounded-[2.25rem]" href="#shop">
+ 148:             <img
+ 149:               class="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
+ 150:               src="../../../assets/home/imagenes/imagen-h2.png"
+ 151:               alt="Productos exclusivos Wonderglam"
+ 152:             />
+ 153:             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+ 154:             <div class="absolute inset-0 flex flex-col justify-end gap-3 p-8 text-white">
+ 155:               <span class="text-xs uppercase tracking-[0.4em] text-white/70">Shop</span>
+ 156:               <h3 class="text-2xl font-bold uppercase tracking-widest">Boutique Wonderglam</h3>
+ 157:               <p class="text-sm text-white/80">
+ 158:                 Kits completos, brochas pro y marcas aliadas disponibles para ti.
+ 159:               </p>
+ 160:             </div>
+ 161:           </a>
+ 162:           <a class="group relative overflow-hidden rounded-[2.25rem]" href="#servicios">
+ 163:             <img
+ 164:               class="h-72 w-full object-cover transition duration-500 group-hover:scale-105"
+ 165:               src="../../../assets/home/imagenes/imagen-h3.png"
+ 166:               alt="Servicio de maquillaje profesional"
+ 167:             />
+ 168:             <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent"></div>
+ 169:             <div class="absolute inset-0 flex flex-col justify-end gap-3 p-8 text-white">
+ 170:               <span class="text-xs uppercase tracking-[0.4em] text-white/70">Servicios</span>
+ 171:               <h3 class="text-2xl font-bold uppercase tracking-widest">Maquillaje para tus eventos</h3>
+ 172:               <p class="text-sm text-white/80">
+ 173:                 Glam, quincea&ntilde;eras, novias y producciones editoriales a la medida.
+ 174:               </p>
+ 175:             </div>
+ 176:           </a>
+ 177:         </div>
+ 178:       </div>
+ 179:     </section>
+ 180: 
+ 181:     <section id="nosotros" class="bg-slate-50 px-4 py-16 sm:px-6 lg:px-8">
+ 182:       <div class="mx-auto max-w-7xl grid gap-10 lg:grid-cols-[1fr,0.9fr] lg:items-center">
+ 183:         <div class="space-y-6">
+ 184:           <p class="text-xs uppercase tracking-[0.4em] text-slate-500">Nosotros</p>
+ 185:           <h2 class="text-3xl font-bold uppercase tracking-widest text-slate-900 sm:text-4xl">
+ 186:             Inspiramos talento con metodolog&iacute;a profesional y humana
+ 187:           </h2>
+ 188:           <p class="text-sm leading-relaxed text-slate-600">
+ 189:             Wonderglam Makeup School nace para acompa&ntilde;ar a nuevas generaciones de artistas. Dise&ntilde;amos experiencias de aprendizaje centradas en la pr&aacute;ctica, el acompa&ntilde;amiento personalizado y la creaci&oacute;n de una comunidad que comparte oportunidades.
+ 190:           </p>
+ 191:           <ul class="grid gap-3 text-sm text-slate-600 sm:grid-cols-2">
+ 192:             <li class="flex items-start gap-3">
+ 193:               <span class="mt-1 h-2.5 w-2.5 rounded-full bg-fuchsia-400"></span>
+ 194:               Mentores activos en la industria
+ 195:             </li>
+ 196:             <li class="flex items-start gap-3">
+ 197:               <span class="mt-1 h-2.5 w-2.5 rounded-full bg-fuchsia-400"></span>
+ 198:               Laboratorio creativo y sesiones guiadas
+ 199:             </li>
+ 200:             <li class="flex items-start gap-3">
+ 201:               <span class="mt-1 h-2.5 w-2.5 rounded-full bg-fuchsia-400"></span>
+ 202:               Networking con marcas aliadas
+ 203:             </li>
+ 204:             <li class="flex items-start gap-3">
+ 205:               <span class="mt-1 h-2.5 w-2.5 rounded-full bg-fuchsia-400"></span>
+ 206:               Plan de crecimiento y emprendimiento
+ 207:             </li>
+ 208:           </ul>
+ 209:         </div>
+ 210:         <div class="rounded-[2.5rem] bg-gradient-to-br from-fuchsia-100 via-white to-slate-100 p-8 shadow-sm">
+ 211:           <div class="space-y-6">
+ 212:             <p class="text-xs uppercase tracking-[0.35em] text-slate-500">Plan acad&eacute;mico</p>
+ 213:             <h3 class="text-2xl font-semibold uppercase tracking-widest text-slate-900">
+ 214:               7 meses de acompa&ntilde;amiento con pr&aacute;cticas semanales
+ 215:             </h3>
+ 216:             <ul class="space-y-4 text-sm text-slate-600">
+ 217:               <li>
+ 218:                 <strong class="text-slate-900">M&oacute;dulo 1.</strong> Bases de maquillaje, skin prep y correcci&oacute;n profesional.
+ 219:               </li>
+ 220:               <li>
+ 221:                 <strong class="text-slate-900">M&oacute;dulo 2.</strong> Glam social, novias y maquillaje para eventos.
+ 222:               </li>
+ 223:               <li>
+ 224:                 <strong class="text-slate-900">M&oacute;dulo 3.</strong> Editorial, tendencia y contenidos para redes.
+ 225:               </li>
+ 226:               <li>
+ 227:                 <strong class="text-slate-900">M&oacute;dulo 4.</strong> Emprendimiento, branding personal y experiencia al cliente.
+ 228:               </li>
+ 229:             </ul>
+ 230:           </div>
+ 231:         </div>
+ 232:       </div>
+ 233:     </section>
+ 234: 
+ 235:     <section id="academia" class="px-4 sm:px-6 lg:px-8">
+ 236:       <div class="mx-auto max-w-7xl grid gap-6 lg:grid-cols-[1fr,0.8fr] lg:items-center">
+ 237:         <div class="space-y-6">
+ 238:           <p class="text-xs uppercase tracking-[0.4em] text-slate-500">Academia</p>
+ 239:           <h2 class="text-3xl font-bold uppercase tracking-widest text-slate-900 sm:text-4xl">
+ 240:             Experimenta, construye y comparte tu portafolio profesional
+ 241:           </h2>
+ 242:           <p class="text-sm leading-relaxed text-slate-600">
+ 243:             Cada alumno accede a estaciones equipadas, modelo asignado y material de marcas profesionales. Adem&aacute;s, documentamos tus avances con sesiones fotogr&aacute;ficas para impulsar tu presencia digital.
+ 244:           </p>
+ 245:           <div class="grid gap-4 text-sm text-slate-600 sm:grid-cols-2">
+ 246:             <div class="rounded-3xl border border-slate-200 p-6">
+ 247:               <h3 class="text-lg font-semibold uppercase tracking-widest text-slate-900">Clases 100% pr&aacute;cticas</h3>
+ 248:               <p class="mt-2 text-sm text-slate-600">Aprende haciendo junto a instructores certificados y feedback inmediato.</p>
+ 249:             </div>
+ 250:             <div class="rounded-3xl border border-slate-200 p-6">
+ 251:               <h3 class="text-lg font-semibold uppercase tracking-widest text-slate-900">Eventos y pasarelas</h3>
+ 252:               <p class="mt-2 text-sm text-slate-600">Participa en producciones reales y amplia tu red de contactos profesionales.</p>
+ 253:             </div>
+ 254:           </div>
+ 255:         </div>
+ 256:         <div class="rounded-[2.5rem] bg-slate-900 p-8 text-white">
+ 257:           <h3 class="text-xl font-semibold uppercase tracking-[0.4em] text-fuchsia-300">Propuesta Wonderglam</h3>
+ 258:           <ul class="mt-6 space-y-4 text-sm text-white/80">
+ 259:             <li class="flex items-start gap-3">
+ 260:               <span class="mt-1 h-2.5 w-2.5 rounded-full bg-fuchsia-400"></span>
+ 261:               Masterclass mensuales con artistas invitados.
+ 262:             </li>
+ 263:             <li class="flex items-start gap-3">
+ 264:               <span class="mt-1 h-2.5 w-2.5 rounded-full bg-fuchsia-400"></span>
+ 265:               Material profesional incluido durante todo el diplomado.
+ 266:             </li>
+ 267:             <li class="flex items-start gap-3">
+ 268:               <span class="mt-1 h-2.5 w-2.5 rounded-full bg-fuchsia-400"></span>
+ 269:               Acceso al Wonderglam Club y a oportunidades laborales.
+ 270:             </li>
+ 271:             <li class="flex items-start gap-3">
+ 272:               <span class="mt-1 h-2.5 w-2.5 rounded-full bg-fuchsia-400"></span>
+ 273:               Seguimiento personalizado y plan de emprendimiento.
+ 274:             </li>
+ 275:           </ul>
+ 276:         </div>
+ 277:       </div>
+ 278:     </section>
+ 279: 
+ 280:     <section id="reviews" class="bg-slate-900 px-4 py-16 text-white sm:px-6 lg:px-8">
+ 281:       <div class="mx-auto max-w-7xl space-y-10">
+ 282:         <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+ 283:           <div>
+ 284:             <p class="text-xs uppercase tracking-[0.4em] text-fuchsia-300">Testimonios</p>
+ 285:             <h2 class="text-3xl font-bold uppercase tracking-widest sm:text-4xl">
+ 286:               Historias que nos inspiran a seguir creando
+ 287:             </h2>
+ 288:           </div>
+ 289:           <p class="max-w-lg text-sm text-white/70">
+ 290:             Conoce la experiencia de alumnas, egresadas y clientes que han vivido el acompa&ntilde;amiento Wonderglam.
+ 291:           </p>
+ 292:         </div>
+ 293:         <div class="flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4">
+ 294:           <article class="min-w-[18rem] snap-start rounded-3xl bg-white/5 p-6 backdrop-blur">
+ 295:             <div class="flex items-center justify-between text-xs uppercase tracking-[0.35em] text-fuchsia-200">
+ 296:               <span>Diplomado 2024</span>
+ 297:               <span class="text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+ 298:             </div>
+ 299:             <p class="mt-4 text-sm text-white/80">
+ 300:               "Mi confianza creci&oacute; con cada sesi&oacute;n. Ahora integro looks editoriales en mis servicios y mi agenda se llen&oacute; al doble."
+ 301:             </p>
+ 302:             <p class="mt-6 text-xs uppercase tracking-[0.3em] text-white/50">Ana G. &bull; Makeup Artist</p>
+ 303:           </article>
+ 304:           <article class="min-w-[18rem] snap-start rounded-3xl bg-white/5 p-6 backdrop-blur">
+ 305:             <div class="flex items-center justify-between text-xs uppercase tracking-[0.35em] text-fuchsia-200">
+ 306:               <span>Masterclass</span>
+ 307:               <span class="text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+ 308:             </div>
+ 309:             <p class="mt-4 text-sm text-white/80">
+ 310:               "El ambiente es incre&iacute;ble, compartimos con artistas invitados y aprendimos tips que elevan cualquier producci&oacute;n."
+ 311:             </p>
+ 312:             <p class="mt-6 text-xs uppercase tracking-[0.3em] text-white/50">Camila R. &bull; Alumna</p>
+ 313:           </article>
+ 314:           <article class="min-w-[18rem] snap-start rounded-3xl bg-white/5 p-6 backdrop-blur">
+ 315:             <div class="flex items-center justify-between text-xs uppercase tracking-[0.35em] text-fuchsia-200">
+ 316:               <span>Servicios</span>
+ 317:               <span class="text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+ 318:             </div>
+ 319:             <p class="mt-4 text-sm text-white/80">
+ 320:               "Me prepararon para mi boda y el proceso fue super c&aacute;lido. Logramos el look de mis sue&ntilde;os y me senti segura todo el evento."
+ 321:             </p>
+ 322:             <p class="mt-6 text-xs uppercase tracking-[0.3em] text-white/50">Mariana D. &bull; Novia Wonderglam</p>
+ 323:           </article>
+ 324:           <article class="min-w-[18rem] snap-start rounded-3xl bg-white/5 p-6 backdrop-blur">
+ 325:             <div class="flex items-center justify-between text-xs uppercase tracking-[0.35em] text-fuchsia-200">
+ 326:               <span>Emprendimiento</span>
+ 327:               <span class="text-amber-400">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+ 328:             </div>
+ 329:             <p class="mt-4 text-sm text-white/80">
+ 330:               "El plan de negocio y branding personal me ayudaron a lanzar mi estudio y generar ventas en linea."
+ 331:             </p>
+ 332:             <p class="mt-6 text-xs uppercase tracking-[0.3em] text-white/50">Pauli L. &bull; Egresada</p>
+ 333:           </article>
+ 334:         </div>
+ 335:       </div>
+ 336:     </section>
+ 337: 
+ 338:     <section id="shop" class="px-4 sm:px-6 lg:px-8">
+ 339:       <div class="mx-auto max-w-7xl space-y-6">
+ 340:         <p class="text-xs uppercase tracking-[0.4em] text-slate-500">Shop</p>
+ 341:         <h2 class="text-3xl font-bold uppercase tracking-widest text-slate-900 sm:text-4xl">
+ 342:           Wonderglam Boutique: producto seleccionado por artistas
+ 343:         </h2>
+ 344:         <p class="max-w-3xl text-sm leading-relaxed text-slate-600">
+ 345:           Descubre kits exclusivos, ediciones limitadas y herramientas dise&ntilde;adas para acompa&ntilde;arte en tus procesos creativos. Todo listo para que emprendas o fortalezcas tu kit profesional.
+ 346:         </p>
+ 347:         <div class="grid gap-6 md:grid-cols-3">
+ 348:           <article class="rounded-3xl border border-slate-200 p-6">
+ 349:             <h3 class="text-lg font-semibold uppercase tracking-widest text-slate-900">Kits personalizados</h3>
+ 350:             <p class="mt-3 text-sm text-slate-600">Selecciona combinaciones seg&uacute;n tu enfoque: social, editorial o FX.</p>
+ 351:           </article>
+ 352:           <article class="rounded-3xl border border-slate-200 p-6">
+ 353:             <h3 class="text-lg font-semibold uppercase tracking-widest text-slate-900">Brochas profesionales</h3>
+ 354:             <p class="mt-3 text-sm text-slate-600">Dise&ntilde;adas para asegurar acabados impecables y durabilidad.</p>
+ 355:           </article>
+ 356:           <article class="rounded-3xl border border-slate-200 p-6">
+ 357:             <h3 class="text-lg font-semibold uppercase tracking-widest text-slate-900">Colaboraciones</h3>
+ 358:             <p class="mt-3 text-sm text-slate-600">Accede a lanzamientos en conjunto con marcas aliadas del sector beauty.</p>
+ 359:           </article>
+ 360:         </div>
+ 361:       </div>
+ 362:     </section>
+ 363: 
+ 364:     <section id="servicios" class="bg-slate-50 px-4 py-16 sm:px-6 lg:px-8">
+ 365:       <div class="mx-auto max-w-7xl space-y-6">
+ 366:         <p class="text-xs uppercase tracking-[0.4em] text-slate-500">Servicios</p>
+ 367:         <h2 class="text-3xl font-bold uppercase tracking-widest text-slate-900 sm:text-4xl">
+ 368:           Dise&ntilde;amos la experiencia de maquillaje para tus eventos clave
+ 369:         </h2>
+ 370:         <div class="grid gap-6 md:grid-cols-3">
+ 371:           <article class="rounded-3xl border border-slate-200 p-6">
+ 372:             <h3 class="text-lg font-semibold uppercase tracking-widest text-slate-900">Novias &amp; Glam social</h3>
+ 373:             <p class="mt-3 text-sm text-slate-600">Pruebas previas, dise&ntilde;o de look y acompa&ntilde;amiento hasta el gran momento.</p>
+ 374:           </article>
+ 375:           <article class="rounded-3xl border border-slate-200 p-6">
+ 376:             <h3 class="text-lg font-semibold uppercase tracking-widest text-slate-900">Editorial &amp; moda</h3>
+ 377:             <p class="mt-3 text-sm text-slate-600">Conceptualizamos propuestas de alto impacto para producciones visuales.</p>
+ 378:           </article>
+ 379:           <article class="rounded-3xl border border-slate-200 p-6">
+ 380:             <h3 class="text-lg font-semibold uppercase tracking-widest text-slate-900">Corporativos &amp; activaciones</h3>
+ 381:             <p class="mt-3 text-sm text-slate-600">Experiencias de maquillaje en vivo para lanzamientos y eventos especiales.</p>
+ 382:           </article>
+ 383:         </div>
+ 384:       </div>
+ 385:     </section>
+ 386: 
+ 387:     <section id="contacto" class="bg-gradient-to-br from-fuchsia-500 via-purple-500 to-slate-900 text-white">
+ 388:       <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+ 389:         <div class="grid gap-12 lg:grid-cols-[1.05fr,0.95fr] lg:items-center">
+ 390:           <div class="space-y-6">
+ 391:             <p class="text-xs uppercase tracking-[0.4em] text-white/70">Contacto</p>
+ 392:             <h2 class="text-3xl font-bold uppercase tracking-widest sm:text-4xl">
+ 393:               Conectemos y dise&ntilde;a tus pr&oacute;ximos looks
+ 394:             </h2>
+ 395:             <p class="max-w-xl text-sm text-white/80">
+ 396:               Escr&iacute;benos por WhatsApp, agenda una visita a la academia o comparte tus dudas. Nuestro equipo est&aacute; listo para ayudarte a comenzar tu camino Wonderglam.
+ 397:             </p>
+ 398:             <div class="flex flex-wrap items-center gap-4">
+ 399:               <a
+ 400:                 class="inline-flex items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold uppercase tracking-wider text-slate-900 shadow transition hover:bg-white/90"
+ 401:                 href="https://wa.me/528126325066"
+ 402:                 target="_blank"
+ 403:                 rel="noopener nofollow"
+ 404:               >
+ 405:                 <img class="h-6 w-6" src="../../../assets/home/imagenes/boton-whatsapp.png" alt="WhatsApp Wonderglam" />
+ 406:                 <span class="ml-3">Chatea ahora</span>
+ 407:               </a>
+ 408:               <a
+ 409:                 class="inline-flex items-center rounded-full border border-white/40 px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition hover:bg-white/10"
+ 410:                 href="tel:+528126325066"
+ 411:               >
+ 412:                 Llamar a Wonderglam
+ 413:               </a>
+ 414:             </div>
+ 415:             <form class="mt-10 grid gap-4" aria-label="Caja de comentarios">
+ 416:               <label class="text-xs uppercase tracking-wider text-white/70" for="home-message">
+ 417:                 Cu&eacute;ntanos qu&eacute; necesitas
+ 418:               </label>
+ 419:               <textarea
+ 420:                 id="home-message"
+ 421:                 class="min-h-[10rem] w-full rounded-3xl border border-white/20 bg-white/10 p-5 text-sm text-white placeholder:text-white/60 focus:border-white/60 focus:outline-none"
+ 422:                 placeholder="Agenda tu visita, solicita informes o comparte tus ideas."
+ 423:               ></textarea>
+ 424:               <button
+ 425:                 type="button"
+ 426:                 class="inline-flex w-max items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold uppercase tracking-wider text-slate-900 transition hover:bg-white/90"
+ 427:               >
+ 428:                 Enviar mensaje
+ 429:               </button>
+ 430:             </form>
+ 431:           </div>
+ 432:           <div class="relative overflow-hidden rounded-[2.75rem]">
+ 433:             <img
+ 434:               class="h-full min-h-[22rem] w-full object-cover"
+ 435:               src="../../../assets/home/imagenes/imagen-contacto.png"
+ 436:               alt="Interior de Wonderglam Studio"
+ 437:             />
+ 438:             <div class="absolute inset-0 bg-black/30"></div>
+ 439:           </div>
+ 440:         </div>
+ 441:       </div>
+ 442:     </section>
+ 443:   </main>
+ 444: 
+ 445:   <footer class="bg-black text-white">
+ 446:     <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+ 447:       <div class="flex flex-col items-center gap-4 text-xs uppercase tracking-wider text-white/60 sm:flex-row sm:justify-between">
+ 448:         <span>Wonderglam Makeup School</span>
+ 449:         <span>&copy; 2025 Wonderglam. Todos los derechos reservados.</span>
+ 450:       </div>
+ 451:     </div>
+ 452:   </footer>
+ 453: </div>

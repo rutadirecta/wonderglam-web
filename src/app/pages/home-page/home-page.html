@@ -1,0 +1,92 @@
+<main class="flex flex-col gap-16 pb-16">
+  <section
+    id="banner"
+    style="background-image: url('../../../assets/bg-papel.jpg')"
+    class="relative overflow-hidden text-white bg-cover bg-center"
+  >
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="relative">
+        <div
+          id="home-banner"
+          class="flex snap-x snap-mandatory gap-6 p-4 pb-8 -m-10 sm:m-0"
+          aria-label="Banners principales"
+        >
+          <article class="group relative min-w-full overflow-hidden">
+            <img
+              class="w-full"
+              src="../../../assets/home/imagenes/banner1.png"
+              alt="Modelo presentando maquillaje profesional"
+            />
+          </article>
+          <article class="group relative min-w-full overflow-hidden">
+            <img
+              class="w-full"
+              src="../../../assets/home/imagenes/banner2.png"
+              alt="Modelo presentando maquillaje profesional"
+            />
+          </article>
+          <article class="group relative min-w-full overflow-hidden">
+            <img
+              class="w-full"
+              src="../../../assets/home/imagenes/banner3.png"
+              alt="Modelo presentando maquillaje profesional"
+            />
+          </article>
+          <article class="group relative min-w-full overflow-hidden">
+            <img
+              class="w-full"
+              src="../../../assets/home/imagenes/banner4.png"
+              alt="Modelo presentando maquillaje profesional"
+            />
+          </article>
+        </div>
+
+        <div class="mt-6 flex items-center justify-center gap-2">
+          <span class="h-2 w-8 rounded-full bg-fuchsia-400/80"></span>
+          <span class="h-2 w-2 rounded-full bg-black/40"></span>
+          <span class="h-2 w-2 rounded-full bg-black/40"></span>
+          <span class="h-2 w-2 rounded-full bg-black/40"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-7xl">
+      <div class="grid sm:gap-6 md:grid-cols-3">
+        <a class="group relative overflow-hidden" href="#academia">
+          <img
+            class="w-full transition duration-500 group-hover:scale-105"
+            src="../../../assets/home/imagenes/imagen-h1.png"
+            alt="Cursos Wonderglam"
+          />
+        </a>
+        <a class="group relative overflow-hidden" href="#academia">
+          <img
+            class="w-full transition duration-500 group-hover:scale-105"
+            src="../../../assets/home/imagenes/imagen-h2.png"
+            alt="Cursos Wonderglam"
+          />
+        </a>
+        <a class="group relative overflow-hidden" href="#academia">
+          <img
+            class="w-full transition duration-500 group-hover:scale-105"
+            src="../../../assets/home/imagenes/imagen-h3.png"
+            alt="Cursos Wonderglam"
+          />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="px-4 sm:px-6 lg:px-8">
+    <div class="mx-auto flex max-w-7xl flex-col gap-6">
+      <span class="sr-only">Resenas de alumnos</span>
+      <div class="grid gap-6 md:grid-cols-3 xl:grid-cols-3">
+        @for (review of reviews; track $index) {
+        <app-google-review [review]="review" />
+        }
+      </div>
+    </div>
+  </section>
+</main>
