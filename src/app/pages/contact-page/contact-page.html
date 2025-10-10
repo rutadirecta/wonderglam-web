@@ -1,1 +1,104 @@
-<p>contact-page works!</p>
+<main class="flex flex-col">
+  <section
+    style="background-image: url('../../../assets/bg-papel.jpg')"
+    class="relative overflow-hidden bg-cover bg-center brightness-105"
+  >
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <h1 class="font-[timber] uppercase tracking-wider text-6xl">Contacto</h1>
+    </div>
+  </section>
+
+  <section>
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-8 text-lg">
+        <div class="flex flex-col sm:flex-row gap-16 items-center">
+          <div class="sm:flex-1">
+            <video
+              class="w-full rounded-lg"
+              src="../../../assets/contacto/videoclip-contacto.mp4"
+              autoplay
+              muted
+              playsinline
+              loop
+            ></video>
+          </div>
+          <div class="flex-2">
+            <form (ngSubmit)="submit()" [formGroup]="form" novalidate>
+              <div class="m-auto w-fit">
+                <div>
+                  <div class="space-y-3 sm:text-start">
+                    <h3
+                      class="font-[truetypewriter] uppercase tracking-wider text-3xl pt-4"
+                    >
+                      Ubicación
+                    </h3>
+                    <p>
+                      Rio Salado #4455 Col. Villa del Rio,<br />
+                      Monterrey N.L., México
+                    </p>
+                    <p>
+                      <a href="tel:+528116906639"> Tel. (81) 1690 6639 </a>
+                    </p>
+
+                    <p>Lunes a Sabado 09:00 - 19:00</p>
+                  </div>
+                </div>
+                <fieldset class="fieldset w-sm">
+                  <h3
+                    class="font-[truetypewriter] uppercase tracking-wider text-3xl pt-4"
+                  >
+                    Escríbenos
+                  </h3>
+                  <label class="label">Nombre</label>
+                  <input
+                    type="text"
+                    class="input w-full input-lg"
+                    placeholder="Nombre"
+                    formControlName="name"
+                  />
+
+                  <label class="label">Teléfono</label>
+                  <input
+                    type="text"
+                    class="input w-full input-lg"
+                    placeholder="Teléfono"
+                    formControlName="phone"
+                  />
+
+                  <label class="label">Email</label>
+                  <input
+                    type="email"
+                    class="input w-full input-lg"
+                    placeholder="Email"
+                    formControlName="email"
+                  />
+
+                  <label class="label">Mensaje</label>
+                  <textarea
+                    class="textarea w-full textarea-lg"
+                    placeholder="Mensaje"
+                    formControlName="message"
+                  ></textarea>
+                  <button
+                    class="btn mt-4 bg-pink-500/80 text-white"
+                    [disabled]="sending"
+                  >
+                    {{ sending ? "Enviando..." : "Enviar" }}
+                  </button>
+                  @if (successMsg) {
+                  <p class="text-green-600">{{ successMsg }}</p>
+                  } @if (errorMsg) {
+                  <p class="text-red-600">{{ errorMsg }}</p>
+                  }
+                </fieldset>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="-mx-16 sm:mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
+      <img src="../../../assets/contacto/banner-contacto.png" alt="" />
+    </div>
+  </section>
+</main>

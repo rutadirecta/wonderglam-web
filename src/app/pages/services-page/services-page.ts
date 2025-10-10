@@ -1,10 +1,9 @@
-import { Component } from '@angular/core';
+import { Component } from "@angular/core";
+import { WaIcon } from "../../components/wa-icon/wa-icon";
 
 @Component({
-  selector: 'app-services-page',
-  imports: [],
-  templateUrl: './services-page.html'
+  selector: "app-services-page",
+  imports: [WaIcon],
+  templateUrl: "./services-page.html",
 })
-export class ServicesPage {
-
-}
+export class ServicesPage {}

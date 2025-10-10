@@ -10,28 +10,49 @@
           aria-label="Wonderglam"
         >
           <img
-            class="h-20 w-auto md:h-16"
+            class="h-20 w-auto md:h-20"
             src="../../../assets/wonderglam-logo.png"
             alt="Wonderglam"
           />
         </a>
         <nav
-          class="flex flex-wrap items-center gap-4 text-sm font-semibold uppercase tracking-wider md:gap-8"
+          class="flex flex-wrap items-center justify-center gap-4 font-semibold uppercase tracking-wider md:gap-8"
         >
-          <a class="transition hover:text-fuchsia-400" routerLink="">Home</a>
-          <a class="transition hover:text-fuchsia-400" routerLink="nosotros"
+          <a
+            class="transition"
+            routerLink=""
+            routerLinkActive="neonTextMenu"
+            [routerLinkActiveOptions]="{ exact: true }"
+            >Home</a
+          >
+          <a
+            class="transition"
+            routerLink="nosotros"
+            routerLinkActive="neonTextMenu"
             >Nosotros</a
           >
-          <a class="transition hover:text-fuchsia-400" routerLink="academia"
+          <a
+            class="transition"
+            routerLink="academia"
+            routerLinkActive="neonTextMenu"
             >Academia</a
           >
-          <a class="transition hover:text-fuchsia-400" routerLink="servicios"
+          <a
+            class="transition"
+            routerLink="servicios"
+            routerLinkActive="neonTextMenu"
             >Servicios</a
           >
-          <a class="transition hover:text-fuchsia-400" routerLink="shop"
+          <a
+            class="transition"
+            routerLink="shop"
+            routerLinkActive="neonTextMenu"
             >Shop</a
           >
-          <a class="transition hover:text-fuchsia-400" routerLink="contacto"
+          <a
+            class="transition"
+            routerLink="contacto"
+            routerLinkActive="neonTextMenu"
             >Contacto</a
           >
         </nav>
@@ -42,11 +63,11 @@
   <router-outlet />
 
   <footer id="contacto" class="bg-black text-white">
-    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:pt-24 sm:px-6 lg:px-8">
       <div class="grid gap-10 md:grid-cols-3">
-        <div class="space-y-4">
+        <div class="space-y-4 text-center sm:text-start">
           <img
-            class="h-16 w-auto"
+            class="h-20 w-auto mx-auto sm:mx-0 neonImg"
             src="../../../assets/wonderglam-logo.png"
             alt="Wonderglam"
           />
@@ -55,39 +76,66 @@
             experiencias memorables.
           </p>
         </div>
-        <div class="space-y-3">
-          <h3 class="font-semibold uppercase tracking-wider text-white/70">
-            Menu
+        <div class="space-y-3 text-center">
+          <h3
+            class="font-[timber] uppercase tracking-wider neonText text-4xl pt-4"
+          >
+            Menú
           </h3>
           <nav
             class="flex flex-col gap-2 text-sm uppercase tracking-wider text-white/80"
           >
-            <a class="transition hover:text-fuchsia-400" href="#home">Home</a>
-            <a class="transition hover:text-fuchsia-400" href="#nosotros"
+            <a
+              class="transition"
+              routerLink=""
+              routerLinkActive="neonText"
+              [routerLinkActiveOptions]="{ exact: true }"
+              >Home</a
+            >
+            <a
+              class="transition"
+              routerLink="nosotros"
+              routerLinkActive="neonText"
               >Nosotros</a
             >
-            <a class="transition hover:text-fuchsia-400" href="#academia"
+            <a
+              class="transition"
+              routerLink="academia"
+              routerLinkActive="neonText"
               >Academia</a
             >
-            <a class="transition hover:text-fuchsia-400" href="#contacto"
+            <a
+              class="transition"
+              routerLink="servicios"
+              routerLinkActive="neonText"
+              >Servicios</a
+            >
+            <a class="transition" routerLink="shop" routerLinkActive="neonText"
+              >Shop</a
+            >
+            <a
+              class="transition"
+              routerLink="contacto"
+              routerLinkActive="neonText"
               >Contacto</a
             >
-            <a class="transition hover:text-fuchsia-400" href="#shop">Shop</a>
           </nav>
         </div>
-        <div class="space-y-3" id="shop">
-          <h3 class="font-semibold uppercase tracking-wider text-white/70">
+        <div class="space-y-3 text-center sm:text-start">
+          <h3
+            class="font-[timber] uppercase tracking-wider neonText text-4xl pt-4"
+          >
             Contacto y horarios
           </h3>
           <p class="text-white/70">
             Rio Salado #4455 Col. Villa del Rio, Monterrey N.L.
           </p>
-          <p class="text-white/70">Tel. (81) 2632 5066</p>
+          <p class="text-white/70">Tel. (81) 1690 6639</p>
           <p class="text-white/70">Lunes a Sabado 09:00 - 19:00</p>
         </div>
       </div>
       <div
-        class="mt-10 border-t border-white/10 pt-6 text-xs uppercase tracking-wider text-white/50"
+        class="text-center mt-10 border-t border-white/10 pt-6 text-xs uppercase tracking-wider text-white/50"
       >
         © 2025 Wonderglam. Todos los derechos reservados.
       </div>

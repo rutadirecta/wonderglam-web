@@ -18,3 +18,27 @@
   font-style: normal;
   font-display: swap;
 }
+
+.neonTextMenu {
+  text-shadow: 0 0 7px #fff, 0 0 10px #d21eff, 0 0 21px #fff, 0 0 42px #aa19bd,
+    0 0 82px #e53afc, 0 0 92px #e53afc, 0 0 102px #e53afc, 0 0 151px #e53afc,
+    0 0 250px #e100ff;
+}
+
+.neonText {
+  text-shadow: 0 0 7px #000, 0 0 10px #fff, 0 0 42px #e53afc, 0 0 92px #e53afc,
+    0 0 151px #e53afc;
+}
+
+.neonImg {
+  filter: drop-shadow(0 0 10px #000) drop-shadow(0 0 1px #fff)
+    drop-shadow(0 0 22px #e53afc) drop-shadow(0 0 92px #e53afc)
+    drop-shadow(0 0 100px #e53afc66);
+}
+
+.btn-whatsapp {
+  @apply bg-gradient-to-tr from-purple-400 to-pink-300 text-white transition capitalize;
+}
+.btn-whatsapp:hover {
+  @apply bg-gradient-to-bl from-purple-500/80 to-pink-400/80  scale-105;
+}
