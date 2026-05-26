@@ -2,13 +2,15 @@
   Component,
   OnDestroy,
   OnInit,
+  ViewChild,
   computed,
-  inject,
   signal,
 } from "@angular/core";
 import { GoogleReview } from "../../components/google-review/google-review";
-import { GooglePlaceReviewsService } from "../../services/google-place-reviews.service";
 import { RouterLink } from "@angular/router";
+import { GoogleMap } from "@angular/google-maps";
+
+declare const google: any;
 
 @Component({
   selector: "app-home-page",
@@ -16,11 +18,6 @@ import { RouterLink } from "@angular/router";
   templateUrl: "./home-page.html",
 })
 export class HomePage implements OnInit, OnDestroy {
-  private readonly googlePlaceReviewsService = inject(
-    GooglePlaceReviewsService
-  );
-
-  reviews = this.googlePlaceReviewsService.reviews;
   readonly banners = [
     {
       src: "../../../assets/home/imagenes/banner1.png",
@@ -47,8 +44,35 @@ export class HomePage implements OnInit, OnDestroy {
   private readonly autoScrollDelay = 3000;
   private autoScrollHandle: ReturnType<typeof setInterval> | null = null;
 
+  public reviews: any[] = [];
+
   ngOnInit(): void {
     this.startAutoScroll();
+  }
+
+  ngAfterViewInit() {
+    const service = new google.maps.places.PlacesService(
+      document.createElement("div")
+    );
+    service.getDetails(
+      {
+        placeId: "ChIJfbDAlyq_YoYR4QU12zFH1ds",
+        fields: ["reviews"],
+        language: "es",
+      },
+      (place: any, status: any) => {
+        if (status === google.maps.places.PlacesServiceStatus.OK && place) {
+          if (place.reviews && place.reviews.length > 0) {
+            this.reviews = place.reviews;
+            console.log("Place Reviews:", this.reviews);
+          } else {
+            console.log("No reviews found for this place.");
+          }
+        } else {
+          console.error("Error fetching place details:", status);
+        }
+      }
+    );
   }
 
   ngOnDestroy(): void {

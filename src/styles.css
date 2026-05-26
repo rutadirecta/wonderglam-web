@@ -3,6 +3,10 @@
   themes: light --default --prefersdark;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 @font-face {
   font-family: "timber";
   src: url("assets/676ac4e9e1af80adc094f191c598fec4.woff") format("woff");

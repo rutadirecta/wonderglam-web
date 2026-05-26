@@ -1,5 +1,4 @@
 import { Component, input } from "@angular/core";
-import { PlaceReview } from "../../services/google-place-reviews.service";
 
 @Component({
   selector: "app-google-review",
@@ -7,5 +6,5 @@ import { PlaceReview } from "../../services/google-place-reviews.service";
   templateUrl: "./google-review.html",
 })
 export class GoogleReview {
-  review = input.required<PlaceReview>();
+  review = input.required<any>();
 }

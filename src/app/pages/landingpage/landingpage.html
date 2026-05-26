@@ -30,6 +30,14 @@
         PROPIO NEGOCIO? EN WONDERGLAM TE IMPULSAMOS A CUMPLIR TUS SUENOS Y SER
         UN MAQUILLISTA PROFESIONAL
       </div>
+      <div>
+        <a
+          [routerLink]="[]"
+          fragment="forma"
+          class="btn mt-4 bg-pink-500/80 text-white text-xl"
+          >¡Reserva tu lugar!</a
+        >
+      </div>
       <div class="mt-8">
         <img class="mx-auto w-full" src="../../../assets/hero1.png" alt="" />
       </div>
@@ -60,6 +68,14 @@
           AL SER ALUMNO EN WONDERGLAM RECIBES
           <span class="text-lime-300">TODO</span> LO NECESARIO PARA POTENCIAR TU
           TALENTO.
+        </div>
+        <div class="text-center">
+          <a
+            [routerLink]="[]"
+            fragment="forma"
+            class="btn mt-4 bg-pink-500/80 text-white text-xl"
+            >¡Reserva tu lugar!</a
+          >
         </div>
       </div>
     </div>
@@ -151,6 +167,332 @@
       src="../../../assets/beneficios.png"
       alt=""
     />
+  </div>
+
+  <div
+    id="reviews"
+    #reviews
+    class="bg-gradient-to-b from-neutral-950 via-black to-neutral-900 text-white"
+  >
+    <div class="w-full max-w-7xl m-auto py-12 px-4 sm:px-6 lg:px-8">
+      <div
+        class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between"
+      >
+        <div class="flex flex-col gap-2">
+          <p class="text-xs uppercase tracking-[0.3em] text-pink-300">
+            Testimonios
+          </p>
+          <div class="font-[timber] text-[min(9vw,4rem)] leading-none">
+            Voces Wonderglam
+          </div>
+          <p class="text-base text-white/80 sm:text-lg">
+            Experiencias reales de quienes viven el Diplomado de Maquillaje
+            Profesional y nuestra comunidad creativa.
+          </p>
+        </div>
+        <img
+          class="hidden h-16 sm:block"
+          src="../../../assets/w-star-logo.png"
+          alt=""
+        />
+      </div>
+
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        <article
+          class="group rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg backdrop-blur"
+        >
+          <div class="flex items-center gap-3">
+            <img
+              class="h-14 w-14 rounded-full object-cover ring-2 ring-pink-400/70"
+              src="../../../assets/landing-page/reviews/ariana.png"
+              alt="Ariana"
+            />
+            <div class="leading-tight">
+              <div class="font-semibold text-white">Ariana</div>
+              <div class="text-sm text-pink-200">Ex Alumna</div>
+            </div>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
+            Mi parte favorita es convivir con más gente que se dedica a lo mismo
+            y que no me dé pena mostrar lo que hago, salir con más compañeros a
+            las prácticas, conocer los imprevistos que salen durante prácticas y
+            saber cómo solucionarlos, somos como familia ❤️
+          </p>
+        </article>
+
+        <article
+          class="group rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg backdrop-blur"
+        >
+          <div class="flex items-center gap-3">
+            <img
+              class="h-14 w-14 rounded-full object-cover ring-2 ring-pink-400/70"
+              src="../../../assets/landing-page/reviews/tadeo.png"
+              alt="Tadeo"
+            />
+            <div class="leading-tight">
+              <div class="font-semibold text-white">Tadeo</div>
+              <div class="text-sm text-pink-200">Ex Alumno</div>
+            </div>
+          </div>
+          <p
+            class="mt-3 text-sm leading-relaxed text-white/85 sm:text-base"
+            [ngStyle]="
+              !showFullTadeo
+                ? {
+                    display: '-webkit-box',
+                    '-webkit-line-clamp': '5',
+                    '-webkit-box-orient': 'vertical',
+                    overflow: 'hidden'
+                  }
+                : {}
+            "
+          >
+            Las prácticas del diplomado y el taller están muy bien guiadas y
+            ponen demasiada atención a los estudiantes para que no quede ninguna
+            duda al aire sobre el tema, están muy bien preparados para brindar
+            una buena clase y contiene muy buena información. Son muy diferentes
+            a otras escuelas y te otorgan muy buena información para seguir
+            aprendiendo y usar diferentes técnicas en el mundo del maquillaje
+            profesional para todo tipo de producción.
+          </p>
+          <button
+            type="button"
+            class="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-pink-200 transition hover:text-white"
+            (click)="showFullTadeo = !showFullTadeo"
+          >
+            {{ showFullTadeo ? "Ver menos" : "Leer completo" }}
+            <span
+              class="inline-block text-xs transition-transform duration-200"
+              [class.rotate-180]="showFullTadeo"
+              >▼</span
+            >
+          </button>
+        </article>
+
+        <article
+          class="group rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg backdrop-blur"
+        >
+          <div class="flex items-center gap-3">
+            <img
+              class="h-14 w-14 rounded-full object-cover ring-2 ring-pink-400/70"
+              src="../../../assets/landing-page/reviews/estrella.png"
+              alt="Estrella"
+            />
+            <div class="leading-tight">
+              <div class="font-semibold text-white">Estrella</div>
+              <div class="text-sm text-pink-200">Alumna</div>
+            </div>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
+            Me encanta la atención, las clases, la Maestra super bien sus clases
+            y dedicación. Promociones excelentes!
+          </p>
+        </article>
+
+        <article
+          class="group rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg backdrop-blur"
+        >
+          <div class="flex items-center gap-3">
+            <img
+              class="h-14 w-14 rounded-full object-cover ring-2 ring-pink-400/70"
+              src="../../../assets/landing-page/reviews/angie.png"
+              alt="Angie"
+            />
+            <div class="leading-tight">
+              <div class="font-semibold text-white">Angie</div>
+              <div class="text-sm text-pink-200">Alumna</div>
+            </div>
+          </div>
+          <p
+            class="mt-3 text-sm leading-relaxed text-white/85 sm:text-base"
+            [ngStyle]="
+              !showFullAngie
+                ? {
+                    display: '-webkit-box',
+                    '-webkit-line-clamp': '5',
+                    '-webkit-box-orient': 'vertical',
+                    overflow: 'hidden'
+                  }
+                : {}
+            "
+          >
+            Ha valido toda la pena entrar al mundo del maquillaje, guiada por
+            las mejores maestras en maquillaje, me fascina que puedan resolverme
+            todas mis dudas en el momento y fuera de la institución, 100%
+            recomendado, cada peso invertido ha valido la pena. No dejen pasar
+            esta linda experiencia, los avances que he tenido en mi maquillaje
+            es increíble, a parte que he tenido la oportunidad de ser partícipe
+            en los eventos como práctica y ha sido fenomenal. Muchas gracias
+            wonderglam 💫💗
+          </p>
+          <button
+            type="button"
+            class="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-pink-200 transition hover:text-white"
+            (click)="showFullAngie = !showFullAngie"
+          >
+            {{ showFullAngie ? "Ver menos" : "Leer completo" }}
+            <span
+              class="inline-block text-xs transition-transform duration-200"
+              [class.rotate-180]="showFullAngie"
+              >▼</span
+            >
+          </button>
+        </article>
+
+        <article
+          class="group rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg backdrop-blur"
+        >
+          <div class="flex items-center gap-3">
+            <img
+              class="h-14 w-14 rounded-full object-cover ring-2 ring-pink-400/70"
+              src="../../../assets/landing-page/reviews/nadia.png"
+              alt="Nadia"
+            />
+            <div class="leading-tight">
+              <div class="font-semibold text-white">Nadia</div>
+              <div class="text-sm text-pink-200">Alumna</div>
+            </div>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
+            Excelentes clases, cuentan con becas, horarios accesibles y muchas
+            oportunidades para realizar prácticas profesionales y seguir
+            creciendo profesionalmente. Además de contar con bolsa de trabajo.
+          </p>
+        </article>
+
+        <article
+          class="group rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg backdrop-blur"
+        >
+          <div class="flex items-center gap-3">
+            <img
+              class="h-14 w-14 rounded-full object-cover ring-2 ring-pink-400/70"
+              src="../../../assets/landing-page/reviews/charlie.png"
+              alt="Charlie"
+            />
+            <div class="leading-tight">
+              <div class="font-semibold text-white">Charlie</div>
+              <div class="text-sm text-pink-200">Ex Alumno</div>
+            </div>
+          </div>
+          <p
+            class="mt-3 text-sm leading-relaxed text-white/85 sm:text-base"
+            [ngStyle]="
+              !showFullCharlie
+                ? {
+                    display: '-webkit-box',
+                    '-webkit-line-clamp': '5',
+                    '-webkit-box-orient': 'vertical',
+                    overflow: 'hidden'
+                  }
+                : {}
+            "
+          >
+            Hola soy Charlie Ortega ex alumno de wonderglam certificado❤️
+            Contando un poco mi experiencia en wonder son muchas las palabras
+            para poder describir pero acortando un poco a sido increíble las
+            profesoras muy amables y comprensivas el formato de estudio muy
+            comprensible y entendible y lo mejor son las oportunidades que te
+            ofrece la escuela para tu portafolio pasarelas de moda, comerciales,
+            teatro, videos musicales, televisión abierta etc y muchas muchas
+            oportunidades más que ey no cualquiera maquilla en multimedios o
+            obras de teatro recién estrenadas en mexico ✨ Y todo eso solo es el
+            10% de todo lo increíble que es estudiar belleza, fx y más si es en
+            wonderglam ❤️💋 Ig: cmk_charlie
+          </p>
+          <button
+            type="button"
+            class="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-pink-200 transition hover:text-white"
+            (click)="showFullCharlie = !showFullCharlie"
+          >
+            {{ showFullCharlie ? "Ver menos" : "Leer completo" }}
+            <span
+              class="inline-block text-xs transition-transform duration-200"
+              [class.rotate-180]="showFullCharlie"
+              >▼</span
+            >
+          </button>
+        </article>
+
+        <article
+          class="group rounded-2xl border border-white/10 bg-white/5 p-5 shadow-lg backdrop-blur"
+        >
+          <div class="flex items-center gap-3">
+            <img
+              class="h-14 w-14 rounded-full object-cover ring-2 ring-pink-400/70"
+              src="../../../assets/landing-page/reviews/ariadna.png"
+              alt="Ariadna"
+            />
+            <div class="leading-tight">
+              <div class="font-semibold text-white">Ariadna</div>
+              <div class="text-sm text-pink-200">Ex Alumna</div>
+            </div>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
+            Una de las escuelas más grandes que he visto en Monterrey, las
+            clases son muy actualizadas y tuve la oportunidad de ayudar en
+            muchas prácticas profesionales, me gusta que las maestras van
+            contigo y no te dejan a tu suerte. Volveré el próximo año para
+            especializarme en maquillaje FX.
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <div class="p-8" id="forma">
+    <form (ngSubmit)="submit()" [formGroup]="form" novalidate>
+      <div class="m-auto w-fit">
+        <fieldset class="fieldset w-sm">
+          <h3
+            class="font-[truetypewriter] uppercase tracking-wider text-3xl pt-4"
+          >
+            ¡Reserva tu lugar!
+          </h3>
+          <label class="label">Nombre</label>
+          <input
+            type="text"
+            class="input w-full input-lg"
+            placeholder="Nombre"
+            formControlName="name"
+          />
+
+          <label class="label">Teléfono</label>
+          <input
+            type="text"
+            class="input w-full input-lg"
+            placeholder="Teléfono"
+            formControlName="phone"
+          />
+
+          <label class="label">Email</label>
+          <input
+            type="email"
+            class="input w-full input-lg"
+            placeholder="Email"
+            formControlName="email"
+          />
+
+          <label class="label">Mensaje</label>
+          <textarea
+            class="textarea w-full textarea-lg"
+            placeholder="Mensaje"
+            formControlName="message"
+          ></textarea>
+
+          <button
+            class="btn mt-4 bg-pink-500/80 text-white"
+            [disabled]="sending"
+          >
+            {{ sending ? "Enviando..." : "Enviar" }}
+          </button>
+          @if (successMsg) {
+          <p class="text-green-600">{{ successMsg }}</p>
+          } @if (errorMsg) {
+          <p class="text-red-600">{{ errorMsg }}</p>
+          }
+        </fieldset>
+      </div>
+    </form>
   </div>
 
   <div class="bg-gradient-to-r from-fuchsia-400 to-sky-300 p-8">
